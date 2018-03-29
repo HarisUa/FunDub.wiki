@@ -1,5 +1,11 @@
-Installation
+# Installation
+
+In your CLI:
+
+```
 git clone https://github.com/HarisUa/FunDub.git
+```
+then
 ```
 cd FunDub
 npm install
